@@ -1,9 +1,33 @@
 import { motion } from 'framer-motion';
 import { Heart, Sparkles } from 'lucide-react';
 import { useState, useEffect } from 'react';
+import valentineConfig from '../valentineConfig';
+
+function getDurationText(startDateStr) {
+  const start = new Date(startDateStr);
+  const today = new Date();
+  let years = today.getFullYear() - start.getFullYear();
+  let months = today.getMonth() - start.getMonth();
+  if (months < 0) {
+    years--;
+    months += 12;
+  }
+  if (today.getDate() < start.getDate()) {
+    months--;
+    if (months < 0) {
+      years--;
+      months += 12;
+    }
+  }
+  if (years >= 1 && months > 0) return `${years} Year${years > 1 ? 's' : ''} ${months} Month${months > 1 ? 's' : ''}`;
+  if (years >= 1) return `${years} Year${years > 1 ? 's' : ''}`;
+  if (months >= 1) return `${months} Month${months > 1 ? 's' : ''}`;
+  return 'Our Journey';
+}
 
 function Landing({ onNavigate }) {
   const [showButton, setShowButton] = useState(false);
+  const durationText = getDurationText(valentineConfig.relationshipStartDate);
 
   useEffect(() => {
     const timer = setTimeout(() => setShowButton(true), 2000);
@@ -39,7 +63,7 @@ function Landing({ onNavigate }) {
           animate={{ y: 0, opacity: 1 }}
           transition={{ delay: 0.5, duration: 1 }}
         >
-          6 Months of Pure Magic
+          {durationText} of Pure Magic
         </motion.h1>
 
         <motion.p
