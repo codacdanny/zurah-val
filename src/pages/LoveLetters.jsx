@@ -105,9 +105,10 @@ function LoveLetters({ reasons: reasonsProp = [] }) {
           💖
         </motion.div>
         <p className="message-text">
-          These are just a few of the countless reasons I love you. 
-          Every day with you is a gift, and I can't wait to create 
-          more beautiful memories together. You mean the world to me.
+        Our relationship is blessed.In this new season, I pray we grow even stronger; in commitment,in God,and in purpose. <br/>
+        May our finances be preserved by God. May our home always know peace. And may our children one day look at us and find Christ living in us. <br/> 
+        To many more years, my best bite.
+Forever starts here. <br/><br/>🤍
         </p>
         <p className="message-signature">— Emerie</p>
       </motion.div>

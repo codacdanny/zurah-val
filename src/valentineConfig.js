@@ -10,25 +10,25 @@ export default {
     {
       title: 'The Beginning',
       date: 'October 1st, 2021',
-      description: 'The day we made it official. The day my life changed forever.',
+      description: 'The day we made it official. The day light found my darkness and everything started making sens',
       color: '#ff6b9d'
     },
     {
       title: 'First Month',
       date: 'November 2021',
-      description: 'Every moment with you felt like a dream. Still does.',
+      description: 'Every moment felt unreal.I wasn’t just falling in love, I was finding peace..',
       color: '#c44569'
     },
     {
       title: 'Growing Stronger',
       date: '2023 – 2025',
-      description: 'Learning, laughing, and loving every second together.',
+      description: 'We learned to love deeper, forgive faster, pray harder, and grow wiser together.',
       color: '#f97f51'
     },
     {
       title: '4years 5months Strong',
       date: 'February 2026',
-      description: 'And I fall for you more deeply every single day.',
+      description: 'A 4.4 CGP. Not just time spent but lives built, hearts aligned, and purpose shared',
       color: '#ff4757'
     }
   ],
@@ -37,47 +37,47 @@ export default {
   loveReasons: [
     {
       title: 'Your Thoughtful Mind',
-      text: 'Every time you think, I like the way you view the whole world innocently it lights me up. It’s the most beautiful thing I’ve ever seen.',
+      text: 'The way you see the world; gently, innocently, reminds me that love doesn’t need noise to be deep',
       color: '#ff6b9d'
     },
     {
       title: 'Your Laughter',
-      text: 'Your laugh is my favorite sound, loud yet genuine. It’s infectious, genuine, and makes every moment better.',
+      text: 'Your laugh heals me without trying. It’s joy in its purest form.',
       color: '#c44569'
     },
     {
       title: 'Your Kindness',
-      text: 'The way you care for everyone around you shows the beautiful soul you have. You inspire me every day.',
+      text: 'You love people so naturally. Watching you love teaches me how to be better.',
       color: '#f97f51'
     },
     {
       title: 'Morning Conversations',
-      text: 'Waking up to your messages and hearing your voice is the perfect start to any day.',
+      text: 'Every day starts right because it starts with you',
       color: '#ff4757'
     },
     {
       title: 'Your Dance',
-      text: 'Your silly moves make me feel like I won the lottery with you. Please never stop.',
+      text: 'You turn ordinary moments into memories. I still can’t believe I get to love you.',
       color: '#ff6348'
     },
     {
       title: 'Your Presence',
-      text: 'You make everything better just by being there. Even though you’re far away, I still feel you around.',
+      text: 'Even when you’re far, I feel safe. That’s how I know it’s real',
       color: '#ffa502'
     },
     {
       title: 'The Little Things',
-      text: 'The way you hold my hand, your random hugs, your sweet texts—every little thing makes me fall deeper.',
+      text: 'Your hands, your hugs, your random messages, they build my whole world quietly.',
       color: '#ff6b9d'
     },
     {
       title: 'Your Dreams',
-      text: 'I love how passionate you are about your dreams. I’m so proud to be by your side as you chase them.',
+      text: 'I’m proud of the woman you’re becoming. And grateful I get to walk beside you.',
       color: '#c44569'
     },
     {
       title: 'Simply You',
-      text: 'You are perfect just the way you are. I love every quirk, every habit, everything that makes you YOU.',
+      text: 'You are not perfect; you are perfectly you, and that’s everything I ever prayed for..',
       color: '#f97f51'
     }
   ],

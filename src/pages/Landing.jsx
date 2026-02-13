@@ -63,7 +63,7 @@ function Landing({ onNavigate }) {
           animate={{ y: 0, opacity: 1 }}
           transition={{ delay: 0.5, duration: 1 }}
         >
-          {durationText} of Pure Magic
+          My Safe Spot 🤍
         </motion.h1>
 
         <motion.p
@@ -72,7 +72,19 @@ function Landing({ onNavigate }) {
           animate={{ y: 0, opacity: 1 }}
           transition={{ delay: 1, duration: 1 }}
         >
-          A journey through our beautiful story
+          Just like light finds its way into darkness,
+and peace finds a home in chaos,
+you found your way into my life, and made it whole.
+        </motion.p>
+        <motion.p
+          className="landing-subtitle"
+          initial={{ y: 30, opacity: 0 }}
+          animate={{ y: 0, opacity: 1 }}
+          transition={{ delay: 1, duration: 1 }}
+        >
+          You filled the vacant spaces,
+completed the puzzle of my world,
+and turned my life into a place called home
         </motion.p>
 
         {showButton && (
